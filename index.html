@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="GLE Komlan Elom — Développeur web et mobile basé à Lomé, Togo. Kotlin, React, Next.js, Vue.js, Laravel.">
+  <title data-i18n="site_title">GLE Komlan Elom — Développeur Web &amp; Mobile</title>
+
+  <!-- 
+    - favicon
+  -->
+  <link rel="shortcut icon" href="./favicon.svg" type="image/svg+xml">
+
+  <!-- 
+    - custom css link
+  -->
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <!-- 
+    - google font link
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&family=Roboto:wght@400;700&family=Saira+Stencil+One&display=swap"
+    rel="stylesheet">
+</head>
+
+<body id="top" class="dark_theme">
+
+  <!-- 
+    - #HEADER
+  -->
+
+  <header class="header" data-header>
+    <div class="container">
+
+      <h1 class="h1 logo">
+        <a href="#">Elom<span>.</span></a>
+      </h1>
+
+      <div class="navbar-actions">
+
+        <div class="lang-toggle" data-lang-toggle>
+          <button class="lang-btn active" data-lang-btn="fr">FR</button>
+          <button class="lang-btn" data-lang-btn="en">EN</button>
+        </div>
+
+        <button class="theme-btn" data-i18n-aria="theme_btn" data-i18n-title="theme_btn" data-theme-btn>
+          <span class="icon"></span>
+        </button>
+
+      </div>
+
+      <button class="nav-toggle-btn" data-i18n-aria="nav_toggle" data-i18n-title="nav_toggle" data-nav-toggle-btn>
+        <span class="one"></span>
+        <span class="two"></span>
+        <span class="three"></span>
+      </button>
+
+      <nav class="navbar" data-navbar>
+        <ul class="navbar-list">
+
+          <li>
+            <a href="#home" class="navbar-link" data-i18n="nav_home">Accueil.</a>
+          </li>
+
+          <li>
+            <a href="#about" class="navbar-link" data-i18n="nav_about">À propos.</a>
+          </li>
+
+          <li>
+            <a href="#skills" class="navbar-link" data-i18n="nav_skills">Compétences.</a>
+          </li>
+
+          <li>
+            <a href="#portfolio" class="navbar-link" data-i18n="nav_projects">Projets.</a>
+          </li>
+
+          <li>
+            <a href="#contact" class="navbar-link" data-i18n="nav_contact">Contact.</a>
+          </li>
+
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+
+
+
+
+  <main>
+    <article class="container">
+
+      <!-- 
+        - #HERO
+      -->
+
+      <section class="hero" id="home">
+
+        <figure class="hero-banner">
+
+          <picture>
+            <source srcset="./assets/images/hero-banner.png" media="(min-width: 768px)">
+            <source srcset="./assets/images/hero-banner-md.png" media="(min-width: 500px)">
+            <img src="./assets/images/hero-banner-sm.png" alt="GLE Komlan Elom, développeur web et mobile"
+              class="w-100">
+          </picture>
+
+        </figure>
+
+        <div class="hero-content">
+
+          <h2 class="h2 hero-title" data-i18n="hero_title">Je Conçois &amp; Développe des Produits Web &amp; Mobile</h2>
+
+          <a href="#contact" class="btn btn-primary" data-i18n="cta_contact">Me contacter</a>
+
+        </div>
+
+        <ul class="hero-social-list">
+
+          <li>
+            <a href="https://github.com/elomski" target="_blank" rel="noopener" class="hero-social-link">
+              <ion-icon name="logo-github"></ion-icon>
+
+              <div class="tooltip">GitHub</div>
+            </a>
+          </li>
+
+          <li>
+            <a href="mailto:elomkhatib@gmail.com" class="hero-social-link">
+              <ion-icon name="mail"></ion-icon>
+
+              <div class="tooltip">Email</div>
+            </a>
+          </li>
+
+          <li>
+            <a href="tel:+22892119439" class="hero-social-link">
+              <ion-icon name="call"></ion-icon>
+
+              <div class="tooltip" data-i18n="tooltip_phone">Téléphone</div>
+            </a>
+          </li>
+
+        </ul>
+
+        <a href="#stats" class="scroll-down" data-i18n="scroll_down">Défiler</a>
+
+      </section>
+
+
+
+
+
+      <!-- 
+        - #STATS
+      -->
+
+      <section class="stats" id="stats">
+        <ul class="stats-list">
+
+          <li>
+            <a href="#" class="stats-card">
+
+              <div class="card-icon">
+                <img src="./assets/images/stats-card_icon-1.png" alt="Badge icon">
+              </div>
+
+              <h2 class="h2 card-title">
+                2+ <strong data-i18n="stat1_label">Années d'expérience</strong>
+              </h2>
+
+              <ion-icon name="chevron-forward-outline"></ion-icon>
+
+            </a>
+          </li>
+
+          <li>
+            <a href="#" class="stats-card">
+
+              <div class="card-icon">
+                <img src="./assets/images/stats-card_icon-2.png" alt="Checkmark icon">
+              </div>
+
+              <h2 class="h2 card-title">
+                6+ <strong data-i18n="stat2_label">Projets réalisés</strong>
+              </h2>
+
+              <ion-icon name="chevron-forward-outline"></ion-icon>
+
+            </a>
+          </li>
+
+          <li>
+            <a href="#" class="stats-card">
+
+              <div class="card-icon">
+                <img src="./assets/images/stats-card_icon-3.png" alt="Peoples rating icon">
+              </div>
+
+              <h2 class="h2 card-title">
+                3 <strong data-i18n="stat3_label">Entreprises collaborées</strong>
+              </h2>
+
+              <ion-icon name="chevron-forward-outline"></ion-icon>
+
+            </a>
+          </li>
+
+        </ul>
+      </section>
+
+
+
+
+
+      <!-- 
+        - #ABOUT
+      -->
+
+      <section class="about" id="about">
+
+        <figure class="about-banner">
+          <img src="./assets/images/about-banner.png" alt="GLE Komlan Elom, développeur web et mobile"
+            class="w-100">
+        </figure>
+
+        <div class="about-content section-content">
+
+          <p class="section-subtitle" data-i18n="about_subtitle">À propos de moi</p>
+
+          <h2 class="h3 section-title" data-i18n="about_title">Développeur Web &amp; Mobile basé à Lomé, Togo</h2>
+
+          <p class="section-text" data-i18n="about_text">
+            Salut ! Je suis Elom, développeur web et mobile dynamique et passionné par la création de produits
+            numériques soignés, du design à la mise en production. Je développe des applications mobiles natives
+            en Kotlin ainsi que des sites et applications web avec React, Next.js, Vue.js et Laravel. J'aime
+            intégrer des API, connecter des services cloud (AWS, Firebase) et optimiser les performances pour
+            offrir la meilleure expérience possible aux utilisateurs. Curieux et rigoureux, je travaille aussi
+            bien en autonomie qu'en équipe, avec les méthodes agiles (Scrum).
+          </p>
+
+          <div class="btn-group">
+            <a href="#contact" class="btn btn-secondary" data-i18n="cta_contact">Me contacter</a>
+
+            <a href="./assets/GLE_Komlan_Elom_CV.pdf" download class="btn btn-primary" data-i18n="cta_cv">Télécharger mon CV</a>
+          </div>
+
+        </div>
+
+      </section>
+
+
+
+
+
+      <!-- 
+        - #SKILLS
+      -->
+
+      <section class="skills" id="skills">
+
+        <div class="skills-content section-content">
+
+          <p class="section-subtitle" data-i18n="skills_subtitle">Mes compétences</p>
+
+          <h2 class="h3 section-title" data-i18n="skills_title">Les technologies que je maîtrise</h2>
+
+          <p class="section-text" data-i18n="skills_text">
+            Je développe des interfaces web et mobiles simples, intuitives et réactives, en m'appuyant sur ces
+            technologies pour livrer des produits performants et bien pensés.
+          </p>
+
+          <div class="skills-toggle" data-toggle-box>
+            <button class="toggle-btn active" data-toggle-btn data-i18n="toggle_skills">Compétences</button>
+
+            <button class="toggle-btn" data-toggle-btn data-i18n="toggle_tools">Outils</button>
+          </div>
+
+        </div>
+
+        <div class="skills-box" data-skills-box>
+
+          <ul class="skills-list">
+
+            <li>
+              <div class="skill-card">
+                <div class="tooltip">HTML5</div>
+
+                <div class="card-icon">
+                  <img src="./assets/images/html5.png" alt="HTML5 logo">
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="skill-card">
+                <div class="tooltip">CSS3</div>
+
+                <div class="card-icon">
+                  <img src="./assets/images/css3.png" alt="CSS3 logo">
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="skill-card">
+                <div class="tooltip">JavaScript</div>
+
+                <div class="card-icon">
+                  <img src="./assets/images/javascript.png" alt="JavaScript logo">
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="skill-card">
+                <div class="tooltip">React</div>
+
+                <div class="card-icon">
+                  <img src="./assets/images/react.png" alt="React logo">
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="skill-card">
+                <div class="tooltip">Next.js</div>
+
+                <div class="card-icon">
+                  <img src="https://cdn.simpleicons.org/nextdotjs/FFFFFF" alt="Next.js logo" width="44" height="44">
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="skill-card">
+                <div class="tooltip">Vue.js</div>
+
+                <div class="card-icon">
+                  <img src="./assets/images/vue.png" alt="Vue.js logo">
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="skill-card">
+                <div class="tooltip">Laravel</div>
+
+                <div class="card-icon">
+                  <img src="https://cdn.simpleicons.org/laravel/FF2D20" alt="Laravel logo" width="44" height="44">
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="skill-card">
+                <div class="tooltip">Kotlin</div>
+
+                <div class="card-icon">
+                  <img src="https://cdn.simpleicons.org/kotlin/7F52FF" alt="Kotlin logo" width="44" height="44">
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="skill-card">
+                <div class="tooltip">MongoDB</div>
+
+                <div class="card-icon">
+                  <img src="https://cdn.simpleicons.org/mongodb/47A248" alt="MongoDB logo" width="44" height="44">
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="skill-card">
+                <div class="tooltip">Firebase</div>
+
+                <div class="card-icon">
+                  <img src="./assets/images/firebase.png" alt="Firebase logo">
+                </div>
+              </div>
+            </li>
+
+          </ul>
+
+          <ul class="tools-list">
+
+            <li>
+              <div class="skill-card">
+                <div class="tooltip">Git</div>
+
+                <div class="card-icon">
+                  <img src="./assets/images/git.png" alt="Git logo">
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="skill-card">
+                <div class="tooltip">GitHub</div>
+
+                <div class="card-icon">
+                  <img src="https://cdn.simpleicons.org/github/FFFFFF" alt="GitHub logo" width="44" height="44">
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="skill-card">
+                <div class="tooltip">VS Code</div>
+
+                <div class="card-icon">
+                  <img src="./assets/images/vs-code.png" alt="VS Code logo">
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="skill-card">
+                <div class="tooltip">Figma</div>
+
+                <div class="card-icon">
+                  <img src="https://cdn.simpleicons.org/figma/FFFFFF" alt="Figma logo" width="44" height="44">
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="skill-card">
+                <div class="tooltip">AWS</div>
+
+                <div class="card-icon">
+                  <img src="https://cdn.simpleicons.org/amazonaws/FF9900" alt="AWS logo" width="44" height="44">
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="skill-card">
+                <div class="tooltip">Npm</div>
+
+                <div class="card-icon">
+                  <img src="./assets/images/npm.png" alt="Npm logo">
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="skill-card">
+                <div class="tooltip" data-i18n="tool_cli">Command Line</div>
+
+                <div class="card-icon">
+                  <img src="./assets/images/command.png" alt="Command Line logo">
+                </div>
+              </div>
+            </li>
+
+          </ul>
+
+        </div>
+
+      </section>
+
+
+
+
+
+      <!-- 
+        - #PROJECTS
+      -->
+
+      <section class="project" id="portfolio">
+
+        <ul class="project-list">
+
+          <li>
+            <div class="project-content section-content">
+
+              <p class="section-subtitle" data-i18n="projects_subtitle">Mes projets</p>
+
+              <h2 class="h3 section-title" data-i18n="projects_title">Quelques projets sur lesquels j'ai travaillé</h2>
+
+              <p class="section-text" data-i18n="projects_text">
+                Une sélection de sites et d'applications web développés en solo ou en équipe, du front-end à
+                l'intégration des API.
+              </p>
+
+            </div>
+          </li>
+
+          <li>
+            <a href="https://www.eldorado-asef.com" target="_blank" rel="noopener" class="project-card">
+
+              <figure class="card-banner">
+                <img src="./assets/images/project-1.png" class="w-100" alt="Site vitrine Église El Dorado & ONG ASEF">
+              </figure>
+
+              <div class="card-content">
+                <h3 class="h4 card-title" data-i18n="proj_asef_title">Église El Dorado &amp; ONG ASEF</h3>
+
+                <time class="publish-date" data-i18n="proj_asef_tag">Site vitrine ONG</time>
+              </div>
+
+            </a>
+          </li>
+
+          <li>
+            <a href="https://bsb-menu.vercel.app" target="_blank" rel="noopener" class="project-card">
+
+              <figure class="card-banner">
+                <img src="./assets/images/project-2.png" class="w-100" alt="BSB Menu, application de menu digital">
+              </figure>
+
+              <div class="card-content">
+                <h3 class="h4 card-title">BSB Menu</h3>
+
+                <time class="publish-date" data-i18n="proj_bsb_tag">Menu digital</time>
+              </div>
+
+            </a>
+          </li>
+
+          <li>
+            <a href="https://gamics-sigma.vercel.app" target="_blank" rel="noopener" class="project-card">
+
+              <figure class="card-banner">
+                <img src="./assets/images/project-3.png" class="w-100" alt="Gamics, application web">
+              </figure>
+
+              <div class="card-content">
+                <h3 class="h4 card-title">Gamics</h3>
+
+                <time class="publish-date" data-i18n="proj_app_tag">Application web</time>
+              </div>
+
+            </a>
+          </li>
+
+          <li>
+            <a href="https://togoges.com" target="_blank" rel="noopener" class="project-card">
+
+              <figure class="card-banner">
+                <img src="./assets/images/project-4.png" class="w-100" alt="TogoGES, application web">
+              </figure>
+
+              <div class="card-content">
+                <h3 class="h4 card-title">TogoGES</h3>
+
+                <time class="publish-date" data-i18n="proj_app_tag">Application web</time>
+              </div>
+
+            </a>
+          </li>
+
+          <li>
+            <a href="https://www.smartlandapp.com" target="_blank" rel="noopener" class="project-card">
+
+              <figure class="card-banner">
+                <img src="./assets/images/project-5.png" class="w-100" alt="SmartLand, application de gestion foncière">
+              </figure>
+
+              <div class="card-content">
+                <h3 class="h4 card-title">SmartLand</h3>
+
+                <time class="publish-date" data-i18n="proj_smartland_tag">Gestion foncière</time>
+              </div>
+
+            </a>
+          </li>
+
+          <li>
+            <a href="https://invoice.vercel.app" target="_blank" rel="noopener" class="project-card">
+
+              <figure class="card-banner">
+                <img src="./assets/images/project-6.png" class="w-100" alt="Invoice, application de facturation">
+              </figure>
+
+              <div class="card-content">
+                <h3 class="h4 card-title">Invoice</h3>
+
+                <time class="publish-date" data-i18n="proj_invoice_tag">Facturation</time>
+              </div>
+
+            </a>
+          </li>
+
+          <li>
+            <a href="https://github.com/elomski" target="_blank" rel="noopener" class="load-more" data-i18n="see_more_github">Voir plus sur GitHub</a>
+          </li>
+
+        </ul>
+
+      </section>
+
+
+
+
+
+      <!-- 
+        - #CONTACT
+      -->
+
+      <section class="contact" id="contact">
+
+        <div class="contact-content section-content">
+
+          <p class="section-subtitle">Contact</p>
+
+          <h2 class="h3 section-title" data-i18n="contact_title">Un projet en tête ? Discutons-en</h2>
+
+          <p class="section-text" data-i18n="contact_text">
+            N'hésitez pas à me contacter pour toute opportunité ou collaboration. Remplissez le formulaire et je
+            reviendrai vers vous rapidement.
+          </p>
+
+          <ul class="contact-list">
+
+            <li class="contact-list-item">
+
+              <div class="contact-item-icon">
+                <ion-icon name="location-outline"></ion-icon>
+              </div>
+
+              <div class="wrapper">
+                <h3 class="h4 contact-item-title" data-i18n="label_address">Adresse :</h3>
+
+                <address class="contact-info">
+                  58ème rue, Malfakassa Kpota Colas, Lomé, Togo
+                </address>
+              </div>
+
+            </li>
+
+            <li class="contact-list-item">
+
+              <div class="contact-item-icon">
+                <ion-icon name="call-outline"></ion-icon>
+              </div>
+
+              <div class="wrapper">
+                <h3 class="h4 contact-item-title" data-i18n="label_phone">Téléphone :</h3>
+
+                <a href="tel:+22892119439" class="contact-info">+228 92 11 94 39</a>
+              </div>
+
+            </li>
+
+            <li class="contact-list-item">
+
+              <div class="contact-item-icon">
+                <ion-icon name="mail-outline"></ion-icon>
+              </div>
+
+              <div class="wrapper">
+                <h3 class="h4 contact-item-title" data-i18n="label_email">Email :</h3>
+
+                <a href="mailto:elomkhatib@gmail.com" class="contact-info">elomkhatib@gmail.com</a>
+              </div>
+
+            </li>
+
+            <li>
+              <ul class="contac-social-list">
+
+                <li>
+                  <a href="https://github.com/elomski" target="_blank" rel="noopener" class="contact-social-link">
+                    <div class="tooltip">GitHub</div>
+
+                    <ion-icon name="logo-github"></ion-icon>
+                  </a>
+                </li>
+
+              </ul>
+            </li>
+
+          </ul>
+
+        </div>
+
+        <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" id="contact-form" class="contact-form">
+
+          <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+
+          <input type="hidden" name="_subject" value="Nouveau message depuis le portfolio">
+
+          <div class="form-wrapper">
+
+            <label for="name" class="form-label" data-i18n="form_name">Nom</label>
+
+            <div class="input-wrapper">
+
+              <input type="text" name="name" id="name" required placeholder="ex. Jean Dupont" data-i18n-placeholder="ph_name" class="input-field">
+
+              <ion-icon name="person-circle"></ion-icon>
+
+            </div>
+
+          </div>
+
+          <div class="form-wrapper">
+
+            <label for="email" class="form-label" data-i18n="form_email">Email</label>
+
+            <div class="input-wrapper">
+
+              <input type="email" name="email" id="email" required placeholder="ex. jean@mail.com" data-i18n-placeholder="ph_email"
+                class="input-field">
+
+              <ion-icon name="mail"></ion-icon>
+
+            </div>
+
+          </div>
+
+          <div class="form-wrapper">
+
+            <label for="phone" class="form-label" data-i18n="form_phone">Téléphone</label>
+
+            <div class="input-wrapper">
+
+              <input type="tel" name="phone" id="phone" required placeholder="Numéro de téléphone" data-i18n-placeholder="ph_phone" class="input-field">
+
+              <ion-icon name="call"></ion-icon>
+
+            </div>
+
+          </div>
+
+          <div class="form-wrapper">
+
+            <label for="message" class="form-label" data-i18n="form_message">Message</label>
+
+            <div class="input-wrapper">
+
+              <textarea name="message" id="message" required placeholder="Écrivez votre message..." data-i18n-placeholder="ph_message"
+                class="input-field"></textarea>
+
+              <ion-icon name="chatbubbles"></ion-icon>
+
+            </div>
+
+          </div>
+
+          <button type="submit" class="btn btn-primary" id="contact-submit-btn" data-i18n="form_submit">Envoyer</button>
+
+          <p class="form-status" id="contact-form-status" role="status" aria-live="polite"></p>
+
+        </form>
+
+      </section>
+
+    </article>
+  </main>
+
+
+
+
+
+  <!-- 
+    - #FOOTER
+  -->
+
+  <footer class="footer">
+    <div class="container">
+
+      <p class="h1 logo">
+        <a href="#">
+          Elom<span>.</span>
+        </a>
+      </p>
+
+      <p class="copyright" data-i18n="footer_copyright">
+        &copy; 2026 GLE Komlan Elom. Tous droits réservés
+      </p>
+
+    </div>
+  </footer>
+
+
+
+
+
+  <!-- 
+    - #GO TO TOP
+  -->
+
+  <a href="#top" class="go-top" data-go-top data-i18n-title="go_top">
+    <ion-icon name="arrow-up"></ion-icon>
+  </a>
+
+
+
+
+
+  <!-- 
+    - custom js link
+  -->
+  <script src="./assets/js/script.js"></script>
+
+  <!-- 
+    - ionicon link
+  -->
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</body>
+
+</html>
